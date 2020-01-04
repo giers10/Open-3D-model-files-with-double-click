@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Blender Launcher
+Exec=/home/giers/.local/bin/blender-launcher.sh %f
+Comment=Blender Launcher
+Terminal=false
+Icon=/home/giers/.local/share/blender/blender.svg
+Type=Application
+Name[de_DE]=Blender Launcher
