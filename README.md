@@ -1,7 +1,7 @@
 # Double-click any 3D file to open it in Blender 2.8
 
 You can run `blender-launcher.sh` like you can run the `blender` binary.  
-I'm using `/home/giers/.local/bin/blender-launcher.sh %f` as launcher command for Blender 2.81a in Linux Mint 19.3. Note that `~` won't work in a .desktop file. Put the .desktop file in `~/.local/share/applications` if it didn't go there automatically after creating it.  
+I'm using `/home/giers/.local/bin/blender-launcher.sh %f` as launcher command for Blender 2.81a in Linux Mint 19.3. Note that `~` won't work in a .desktop file. Put the .desktop file in `~/.local/share/applications` if it didn't go there automatically after creating it.   
 Put `blender-launcher.sh` and `blender_2.8_import_3dobjects.py` in `~/.local/bin`. Blender is expected to be in `~/.local/share/blender`, you can change that path in the .sh.  
 
 ## How to set MIME-Types and respective icons in Linux Mint 19.3
